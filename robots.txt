@@ -1,0 +1,6 @@
+# Every crawler may read everything on enanae.github.io.
+User-agent: *
+Allow: /
+
+Sitemap: https://enanae.github.io/sitemap.xml
+Sitemap: https://enanae.github.io/hilight/sitemap.xml
